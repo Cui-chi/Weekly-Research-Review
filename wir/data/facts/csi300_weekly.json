@@ -1,0 +1,16 @@
+{
+  "code": "000300",
+  "current_week_close": 4804.48,
+  "current_week_last_trade_date": "2026-07-08",
+  "generated_at": "2026-07-08T09:29:26.439776+08:00",
+  "historical_validation_source": "yahoo",
+  "historical_validation_status": "PASS_WITH_STALE_BACKUP",
+  "indicator": "CSI300",
+  "partial_week": true,
+  "previous_week_close": 4842.17,
+  "previous_week_last_trade_date": "2026-07-03",
+  "primary_freshness_status": "FRESH",
+  "primary_source": "eastmoney",
+  "week_id": "2026-W28",
+  "weekly_return": -0.0077837002831375735
+}

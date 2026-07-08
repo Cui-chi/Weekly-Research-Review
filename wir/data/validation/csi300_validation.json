@@ -1,0 +1,164 @@
+{
+  "cross_source": {
+    "avg_close_diff_pct": 2.2885494203768064e-08,
+    "backup_is_stale": true,
+    "backup_latest_date": "2026-07-03",
+    "common_dates_count": 20,
+    "failed_dates": [],
+    "max_close_diff_pct": 4.4131890043042726e-08,
+    "rows": [
+      {
+        "backup_close": 4816.919921875,
+        "close_diff_pct": 1.6218870164495065e-08,
+        "date": "2026-06-05",
+        "primary_close": 4816.92,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4713.64013671875,
+        "close_diff_pct": 2.9004919695305942e-08,
+        "date": "2026-06-08",
+        "primary_close": 4713.64,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4801.81005859375,
+        "close_diff_pct": 1.2202429833713189e-08,
+        "date": "2026-06-09",
+        "primary_close": 4801.81,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4748.58984375,
+        "close_diff_pct": 3.29045043150744e-08,
+        "date": "2026-06-10",
+        "primary_close": 4748.59,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4722.41015625,
+        "close_diff_pct": 3.30869196333057e-08,
+        "date": "2026-06-11",
+        "primary_close": 4722.41,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4777.31982421875,
+        "close_diff_pct": 3.679494982730102e-08,
+        "date": "2026-06-12",
+        "primary_close": 4777.32,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4891.7099609375,
+        "close_diff_pct": 7.985448858656745e-09,
+        "date": "2026-06-15",
+        "primary_close": 4891.71,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4884.22998046875,
+        "close_diff_pct": 3.998839031626796e-09,
+        "date": "2026-06-16",
+        "primary_close": 4884.23,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4931.39013671875,
+        "close_diff_pct": 2.7724181148232426e-08,
+        "date": "2026-06-17",
+        "primary_close": 4931.39,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4941.60009765625,
+        "close_diff_pct": 1.976207091553386e-08,
+        "date": "2026-06-18",
+        "primary_close": 4941.6,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 5059.66015625,
+        "close_diff_pct": 3.088152171203582e-08,
+        "date": "2026-06-22",
+        "primary_close": 5059.66,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4919.39013671875,
+        "close_diff_pct": 2.779180948706687e-08,
+        "date": "2026-06-23",
+        "primary_close": 4919.39,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4943.02001953125,
+        "close_diff_pct": 3.951278684577959e-09,
+        "date": "2026-06-24",
+        "primary_close": 4943.02,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 5020.10009765625,
+        "close_diff_pct": 1.9453048671580668e-08,
+        "date": "2026-06-25",
+        "primary_close": 5020.1,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4868.22021484375,
+        "close_diff_pct": 4.4131890043042726e-08,
+        "date": "2026-06-26",
+        "primary_close": 4868.22,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4926.919921875,
+        "close_diff_pct": 1.5856762454588175e-08,
+        "date": "2026-06-29",
+        "primary_close": 4926.92,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4979.43017578125,
+        "close_diff_pct": 3.5301480231464584e-08,
+        "date": "2026-06-30",
+        "primary_close": 4979.43,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4958.97998046875,
+        "close_diff_pct": 3.93856187430531e-09,
+        "date": "2026-07-01",
+        "primary_close": 4958.98,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4812.2998046875,
+        "close_diff_pct": 4.0586102317374004e-08,
+        "date": "2026-07-02",
+        "primary_close": 4812.3,
+        "validation_status": "PASS"
+      },
+      {
+        "backup_close": 4842.169921875,
+        "close_diff_pct": 1.6134295176080056e-08,
+        "date": "2026-07-03",
+        "primary_close": 4842.17,
+        "validation_status": "PASS"
+      }
+    ],
+    "validation_status": "PASS_WITH_STALE_BACKUP"
+  },
+  "freshness": {
+    "checked_at": "2026-07-08T09:29:26.436853+08:00",
+    "freshness_reason": "weekday; latest primary date is today",
+    "freshness_status": "FRESH",
+    "latest_backup_date": "2026-07-03",
+    "latest_primary_date": "2026-07-08"
+  },
+  "primary_sequence": {
+    "errors": [],
+    "warnings": []
+  }
+}
