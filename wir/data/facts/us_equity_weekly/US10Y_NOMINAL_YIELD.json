@@ -1,0 +1,19 @@
+{
+  "asset_module": "US_EQUITY",
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:09:08.342800+08:00",
+  "indicator": "US10Y_NOMINAL_YIELD",
+  "latest_observation_date": "2026-07-07",
+  "latest_value_percent": 4.55,
+  "name": "美国10年期国债名义收益率",
+  "partial_week": true,
+  "previous_week_observation_date": "2026-07-02",
+  "previous_week_value_percent": 4.49,
+  "primary_source": "fred:DGS10",
+  "source_authority": "OFFICIAL_GOVERNMENT",
+  "type": "yield",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W28",
+  "weekly_change_basis_points": 6.0,
+  "weekly_change_percentage_points": 0.06
+}

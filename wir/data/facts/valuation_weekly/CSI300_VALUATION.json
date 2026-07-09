@@ -1,0 +1,22 @@
+{
+  "asset_module": "A_SHARE",
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:08:00.365466+08:00",
+  "index_indicator": "CSI300",
+  "indicator": "CSI300_VALUATION",
+  "latest_observation_date": "2026-07-08",
+  "name": "沪深300估值",
+  "partial_week": true,
+  "pb": 1.41,
+  "pb_status": "NO_HISTORY",
+  "pb_weekly_change": null,
+  "pe_ttm": 14.41,
+  "pe_weekly_change": -0.011659807956104218,
+  "previous_week_pb": null,
+  "previous_week_pe_ttm": 14.58,
+  "primary_source": "csindex_official",
+  "source_authority": "OFFICIAL_INDEX_PROVIDER",
+  "type": "valuation",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W28"
+}

@@ -1,0 +1,32 @@
+{
+  "network_check": {
+    "timeout_seconds": 5,
+    "overall_timeout_seconds": 12,
+    "general_targets": [
+      "https://www.baidu.com",
+      "https://www.apple.com"
+    ],
+    "module_targets": {
+      "A_SHARE": [
+        "https://push2his.eastmoney.com",
+        "https://www.sse.com.cn",
+        "https://www.szse.cn",
+        "https://www.csindex.com.cn"
+      ],
+      "US_EQUITY": [
+        "https://query1.finance.yahoo.com",
+        "https://fred.stlouisfed.org",
+        "https://cdn.cboe.com"
+      ]
+    }
+  },
+  "retry": {
+    "max_retries": 3,
+    "delays_minutes": [10, 30, 60]
+  },
+  "network_window": {
+    "offline_start": "18:00",
+    "online_start": "09:00",
+    "timezone": "Asia/Shanghai"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "builder_version": "1.0",
+  "facts": [
+    {
+      "current_week_last_trade_date": "2026-07-08",
+      "data_status": "FRESH",
+      "indicator": "CSI300",
+      "name": "沪深300",
+      "partial_week": true,
+      "source_authority": "NON_OFFICIAL_MARKET_SOURCE",
+      "type": "index_return",
+      "validation_status": "PASS_WITH_STALE_BACKUP",
+      "weekly_return": -0.01789280425924744
+    },
+    {
+      "current_week_last_trade_date": "2026-07-08",
+      "data_status": "FRESH",
+      "indicator": "CSI_A500",
+      "name": "中证A500",
+      "partial_week": true,
+      "source_authority": "NON_OFFICIAL_MARKET_SOURCE",
+      "type": "index_return",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_return": -0.02696256724703583
+    },
+    {
+      "current_week_avg_amount_cny": 2749322000000.0,
+      "current_week_trade_days": 3,
+      "data_status": "FRESH",
+      "indicator": "A_SHARE_TURNOVER",
+      "latest_trade_date": "2026-07-08",
+      "name": "沪深A股成交额",
+      "partial_week": true,
+      "previous_week_avg_amount_cny": 3419876200000.0,
+      "rolling_20d_avg_amount_cny": 3193693300000.0,
+      "source_authority": "OFFICIAL_EXCHANGE",
+      "type": "market_turnover",
+      "validation_status": "PRIMARY_ONLY",
+      "vs_20d_avg": -0.13914025495184523,
+      "wow_change": -0.1960755772387316
+    },
+    {
+      "data_status": "FRESH",
+      "index_indicator": "CSI300",
+      "indicator": "CSI300_VALUATION",
+      "latest_observation_date": "2026-07-08",
+      "name": "沪深300估值",
+      "partial_week": true,
+      "pb": 1.41,
+      "pb_status": "NO_HISTORY",
+      "pb_weekly_change": null,
+      "pe_ttm": 14.41,
+      "pe_weekly_change": -0.011659807956104218,
+      "previous_week_pb": null,
+      "previous_week_pe_ttm": 14.58,
+      "source_authority": "OFFICIAL_INDEX_PROVIDER",
+      "type": "valuation",
+      "validation_status": "PRIMARY_ONLY"
+    },
+    {
+      "data_status": "FRESH",
+      "index_indicator": "CSI_A500",
+      "indicator": "CSI_A500_VALUATION",
+      "latest_observation_date": "2026-07-08",
+      "name": "中证A500估值",
+      "partial_week": true,
+      "pb": null,
+      "pb_status": "NOT_AVAILABLE",
+      "pb_weekly_change": null,
+      "pe_ttm": 16.54,
+      "pe_weekly_change": -0.017814726840855166,
+      "previous_week_pb": null,
+      "previous_week_pe_ttm": 16.84,
+      "source_authority": "OFFICIAL_INDEX_PROVIDER",
+      "type": "valuation",
+      "validation_status": "PRIMARY_ONLY"
+    }
+  ],
+  "generated_at": "2026-07-09T15:08:00.374695+08:00",
+  "module": "A_SHARE",
+  "module_completeness": {
+    "available_count": 5,
+    "failed_indicators": [],
+    "missing_indicators": [],
+    "required_count": 5,
+    "status": "COMPLETE"
+  },
+  "module_confidence": {
+    "level": "MEDIUM",
+    "reasons": [
+      "CSI300 backup source is stale",
+      "CSI_A500 is primary-only (non-official source)",
+      "A_SHARE_TURNOVER uses official primary-only sources",
+      "CSI300_VALUATION uses official primary-only sources",
+      "CSI_A500_VALUATION uses official primary-only sources"
+    ]
+  },
+  "module_status": "COMPLETE",
+  "partial_week": true,
+  "period": {
+    "end": "2026-07-12",
+    "start": "2026-07-06"
+  },
+  "week_id": "2026-W28"
+}

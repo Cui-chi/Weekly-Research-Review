@@ -1,0 +1,27 @@
+{
+  "asset_module": "A_SHARE",
+  "code": "000510",
+  "cross_source": {
+    "avg_close_diff_pct": null,
+    "backup_is_stale": true,
+    "backup_latest_date": null,
+    "common_dates_count": 0,
+    "failed_dates": [],
+    "max_close_diff_pct": null,
+    "rows": [],
+    "validation_status": "PRIMARY_ONLY"
+  },
+  "freshness": {
+    "checked_at": "2026-07-09T15:08:00.357336+08:00",
+    "freshness_reason": "weekday before close; latest primary date is previous weekday",
+    "freshness_status": "FRESH",
+    "latest_backup_date": null,
+    "latest_primary_date": "2026-07-08"
+  },
+  "indicator": "CSI_A500",
+  "name": "中证A500",
+  "primary_sequence": {
+    "errors": [],
+    "warnings": []
+  }
+}

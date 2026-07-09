@@ -1,0 +1,79 @@
+{
+  "data_result": {
+    "archive_created": false,
+    "archive_file": null,
+    "latest_trade_date": null,
+    "latest_turnover_date": null,
+    "latest_valuation_date": null,
+    "module_completeness": null,
+    "module_confidence": null,
+    "partial_week": null,
+    "week_id": null
+  },
+  "duration_ms": 296003,
+  "errors": [
+    "Interrupted during weekly dry-run turnover fetch"
+  ],
+  "execution_id": "20260708T170533+0800-a-share-weekly-archive-manual",
+  "exit_code": 1,
+  "finished_at": "2026-07-08T17:10:29.393555+08:00",
+  "host": "localhost",
+  "job_name": "A_SHARE_WEEKLY_ARCHIVE",
+  "pid": 16943,
+  "previous_successful_execution_id": "20260708T170337+0800-a-share-daily-refresh-manual",
+  "started_at": "2026-07-08T17:05:33.390002+08:00",
+  "status": "FAILED",
+  "steps": [
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:05:33.493154+08:00",
+      "input_dates": {},
+      "message": "precheck ok",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:05:33.492456+08:00",
+      "status": "SUCCESS",
+      "step": "PRECHECK",
+      "warnings": []
+    },
+    {
+      "duration_ms": 614,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:05:34.108323+08:00",
+      "input_dates": {},
+      "message": "index fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/index_daily/CSI300.csv",
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/index_daily/CSI_A500.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:05:33.493993+08:00",
+      "status": "SUCCESS",
+      "step": "INDEX_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": null,
+      "error_code": null,
+      "errors": [],
+      "finished_at": null,
+      "input_dates": {},
+      "message": null,
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:05:34.108885+08:00",
+      "status": "RUNNING",
+      "step": "TURNOVER_FETCH",
+      "warnings": []
+    }
+  ],
+  "trigger_type": "MANUAL",
+  "warnings": [],
+  "working_directory": "/Users/cuichi/Documents/WIR"
+}

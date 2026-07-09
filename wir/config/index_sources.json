@@ -1,0 +1,25 @@
+{
+  "CSI300": {
+    "asset_module": "A_SHARE",
+    "name": "沪深300",
+    "code": "000300",
+    "primary_source": "eastmoney",
+    "eastmoney_secid": "1.000300",
+    "backup_source": "yahoo",
+    "yahoo_symbol": "000300.SS",
+    "enabled": true
+  },
+  "CSI_A500": {
+    "asset_module": "A_SHARE",
+    "name": "中证A500",
+    "code": "000510",
+    "primary_source": "eastmoney",
+    "eastmoney_secid": "1.000510",
+    "backup_source": null,
+    "yahoo_symbol": null,
+    "enabled": true,
+    "validation_mode": "PRIMARY_ONLY",
+    "source_notes": "Yahoo candidate 000510.SS was reachable but did not provide enough daily history for 20 common trading-day validation."
+  }
+}
+

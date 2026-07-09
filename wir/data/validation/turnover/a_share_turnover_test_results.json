@@ -1,0 +1,17 @@
+{
+  "command": "python3 -m unittest discover tests",
+  "generated_at": "2026-07-08T13:43:49.284453+08:00",
+  "total": {
+    "tests_run": 95,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "market_turnover": {
+    "tests_run": 59,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  }
+}

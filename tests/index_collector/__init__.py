@@ -1,0 +1,2 @@
+"""Generic index collector tests."""
+

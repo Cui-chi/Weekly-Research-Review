@@ -1,0 +1,18 @@
+{
+  "asset_module": "A_SHARE",
+  "code": "000510",
+  "current_week_close": 5952.43,
+  "current_week_last_trade_date": "2026-07-08",
+  "generated_at": "2026-07-09T15:08:00.358639+08:00",
+  "historical_validation_source": null,
+  "historical_validation_status": "PRIMARY_ONLY",
+  "indicator": "CSI_A500",
+  "name": "中证A500",
+  "partial_week": true,
+  "previous_week_close": 6117.37,
+  "previous_week_last_trade_date": "2026-07-03",
+  "primary_freshness_status": "FRESH",
+  "primary_source": "eastmoney",
+  "week_id": "2026-W28",
+  "weekly_return": -0.02696256724703583
+}

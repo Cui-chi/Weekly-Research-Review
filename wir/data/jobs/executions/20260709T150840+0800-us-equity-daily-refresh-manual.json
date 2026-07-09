@@ -1,0 +1,273 @@
+{
+  "catch_up_info": {
+    "catch_up_completed_at": null,
+    "catch_up_for_execution_ids": [],
+    "catch_up_result": null
+  },
+  "data_result": {
+    "archive_created": false,
+    "archive_file": null,
+    "latest_dollar_index_date": "2026-07-02",
+    "latest_us_trade_date": "2026-07-08",
+    "latest_valuation_date": null,
+    "latest_vix_date": "2026-07-08",
+    "latest_yield_date": "2026-07-07",
+    "module_completeness": "COMPLETE",
+    "module_confidence": "MEDIUM",
+    "partial_week": true,
+    "week_id": "2026-W28"
+  },
+  "duration_ms": 17441,
+  "errors": [],
+  "execution_id": "20260709T150840+0800-us-equity-daily-refresh-manual",
+  "exit_code": 0,
+  "finished_at": "2026-07-09T15:09:08.404482+08:00",
+  "host": "localhost",
+  "job_name": "US_EQUITY_DAILY_REFRESH",
+  "network_check": {
+    "checked_at": "2026-07-09T15:08:40.403781+08:00",
+    "dns_available": true,
+    "duration_ms": 10558,
+    "error_code": null,
+    "general_https_available": true,
+    "message": "网络可用",
+    "module_targets_reachable": 2,
+    "module_targets_total": 3,
+    "network_available": true,
+    "reachable_targets": [
+      "https://www.baidu.com",
+      "https://www.apple.com",
+      "https://query1.finance.yahoo.com",
+      "https://cdn.cboe.com"
+    ],
+    "unreachable_targets": [
+      "https://fred.stlouisfed.org"
+    ]
+  },
+  "pid": 24309,
+  "previous_successful_execution_id": "20260709T094308+0800-us-equity-weekly-archive-manual",
+  "retry_info": {
+    "last_retry_at": null,
+    "max_retries": 3,
+    "next_retry_at": null,
+    "parent_execution_id": null,
+    "retry_count": 0,
+    "retry_delays_minutes": [
+      10,
+      30,
+      60
+    ],
+    "retry_policy": "network_and_source_aware",
+    "retry_reason": null,
+    "root_execution_id": "20260709T150840+0800-us-equity-daily-refresh-manual",
+    "waiting_for_catch_up": false,
+    "waiting_for_network": false
+  },
+  "started_at": "2026-07-09T15:08:50.963468+08:00",
+  "status": "SUCCESS",
+  "steps": [
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:08:50.996250+08:00",
+      "input_dates": {},
+      "message": "precheck ok",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:08:50.995563+08:00",
+      "status": "SUCCESS",
+      "step": "PRECHECK",
+      "warnings": []
+    },
+    {
+      "duration_ms": 3388,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:08:54.385418+08:00",
+      "input_dates": {},
+      "message": "NASDAQ100/SP500 fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/NASDAQ100.csv",
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/SP500.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:08:50.996780+08:00",
+      "status": "SUCCESS",
+      "step": "INDEX_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 4957,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:08:59.343994+08:00",
+      "input_dates": {},
+      "message": "US10Y_NOMINAL_YIELD/US10Y_REAL_YIELD/US5Y_REAL_YIELD fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/US10Y_NOMINAL_YIELD.csv",
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/US10Y_REAL_YIELD.csv",
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/US5Y_REAL_YIELD.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:08:54.386024+08:00",
+      "status": "SUCCESS",
+      "step": "YIELD_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 1342,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:00.686835+08:00",
+      "input_dates": {},
+      "message": "DOLLAR_INDEX fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/DOLLAR_INDEX.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:08:59.344635+08:00",
+      "status": "SUCCESS",
+      "step": "DOLLAR_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 4151,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:04.838846+08:00",
+      "input_dates": {},
+      "message": "VIX fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/us_equity/VIX.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:00.687454+08:00",
+      "status": "SUCCESS",
+      "step": "VIX_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:04.840372+08:00",
+      "input_dates": {},
+      "message": "估值暂未接入（无可靠指数级PE来源）",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:04.839829+08:00",
+      "status": "SKIPPED",
+      "step": "VALUATION_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 3520,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:08.361643+08:00",
+      "input_dates": {},
+      "message": "facts build complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/DOLLAR_INDEX.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/NASDAQ100.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/SP500.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/US10Y_NOMINAL_YIELD.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/US10Y_REAL_YIELD.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/US5Y_REAL_YIELD.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/us_equity_weekly/VIX.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:04.840808+08:00",
+      "status": "SUCCESS",
+      "step": "FACTS_BUILD",
+      "warnings": []
+    },
+    {
+      "duration_ms": 6,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:08.369228+08:00",
+      "input_dates": {},
+      "message": "module build complete",
+      "output_dates": {
+        "latest_dollar_index_date": "2026-07-02",
+        "latest_us_trade_date": "2026-07-08",
+        "latest_valuation_date": null,
+        "latest_vix_date": "2026-07-08",
+        "latest_yield_date": "2026-07-07"
+      },
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/facts/modules/us_equity_weekly.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:08.362711+08:00",
+      "status": "SUCCESS",
+      "step": "MODULE_BUILD",
+      "warnings": []
+    },
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:08.370886+08:00",
+      "input_dates": {},
+      "message": "daily refresh does not archive",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:08.370047+08:00",
+      "status": "SKIPPED",
+      "step": "ARCHIVE",
+      "warnings": []
+    },
+    {
+      "duration_ms": 17,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:08.389904+08:00",
+      "input_dates": {},
+      "message": "web data built",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/web/data/wir_data.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:08.371944+08:00",
+      "status": "SUCCESS",
+      "step": "WEB_DATA_BUILD",
+      "warnings": []
+    },
+    {
+      "duration_ms": 7,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-09T15:09:08.397974+08:00",
+      "input_dates": {},
+      "message": "post validation ok",
+      "output_dates": {
+        "latest_dollar_index_date": "2026-07-02",
+        "latest_us_trade_date": "2026-07-08",
+        "latest_valuation_date": null,
+        "latest_vix_date": "2026-07-08",
+        "latest_yield_date": "2026-07-07"
+      },
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-09T15:09:08.390620+08:00",
+      "status": "SUCCESS",
+      "step": "POST_VALIDATION",
+      "warnings": []
+    }
+  ],
+  "trigger_type": "MANUAL",
+  "warnings": [],
+  "working_directory": "/Users/cuichi/Documents/WIR"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_module": "US_EQUITY",
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:09:08.343872+08:00",
+  "indicator": "US10Y_REAL_YIELD",
+  "latest_observation_date": "2026-07-07",
+  "latest_value_percent": 2.3,
+  "name": "美国10年期TIPS实际利率",
+  "partial_week": true,
+  "previous_week_observation_date": "2026-07-02",
+  "previous_week_value_percent": 2.26,
+  "primary_source": "fred:DFII10",
+  "source_authority": "OFFICIAL_GOVERNMENT",
+  "type": "yield",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W28",
+  "weekly_change_basis_points": 4.0,
+  "weekly_change_percentage_points": 0.04
+}

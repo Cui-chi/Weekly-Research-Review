@@ -1,0 +1,20 @@
+{
+  "asset_module": "A_SHARE",
+  "current_week_avg_amount_cny": 2749322000000.0,
+  "current_week_end": "2026-07-08",
+  "current_week_start": "2026-07-06",
+  "current_week_trade_days": 3,
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:08:00.362463+08:00",
+  "historical_validation_status": "PRIMARY_ONLY",
+  "indicator": "A_SHARE_TURNOVER",
+  "latest_trade_date": "2026-07-08",
+  "name": "沪深A股成交额",
+  "partial_week": true,
+  "previous_week_avg_amount_cny": 3419876200000.0,
+  "previous_week_trade_days": 5,
+  "rolling_20d_avg_amount_cny": 3193693300000.0,
+  "vs_20d_avg": -0.13914025495184523,
+  "week_id": "2026-W28",
+  "wow_change": -0.1960755772387316
+}

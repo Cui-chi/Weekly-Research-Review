@@ -1,0 +1,18 @@
+{
+  "asset_module": "A_SHARE",
+  "checked_at": "2026-07-09T15:08:00.362054+08:00",
+  "freshness": {
+    "checked_at": "2026-07-09T15:08:00.361913+08:00",
+    "freshness_reason": "weekday before close; latest date is previous weekday",
+    "freshness_status": "FRESH",
+    "latest_trade_date": "2026-07-08"
+  },
+  "indicator": "A_SHARE_TURNOVER",
+  "name": "沪深A股成交额",
+  "record_count": 32,
+  "sequence": {
+    "errors": [],
+    "warnings": []
+  },
+  "validation_status": "PRIMARY_ONLY"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_module": "US_EQUITY",
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:09:08.346098+08:00",
+  "indicator": "US5Y_REAL_YIELD",
+  "latest_observation_date": "2026-07-07",
+  "latest_value_percent": 1.99,
+  "name": "美国5年期TIPS实际利率",
+  "partial_week": true,
+  "previous_week_observation_date": "2026-07-02",
+  "previous_week_value_percent": 1.99,
+  "primary_source": "fred:DFII5",
+  "source_authority": "OFFICIAL_GOVERNMENT",
+  "type": "yield",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W28",
+  "weekly_change_basis_points": 0.0,
+  "weekly_change_percentage_points": 0.0
+}

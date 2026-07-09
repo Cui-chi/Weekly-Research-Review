@@ -1,0 +1,317 @@
+{
+  "fetched_at": "2026-07-09T15:07:44.120217+08:00",
+  "http_status": 200,
+  "observation_date": "2026-05-25",
+  "original_unit": "亿元",
+  "raw_payload": [
+    {
+      "data": [
+        {
+          "cjje": "17,615.34",
+          "lbmc": "股票",
+          "ltsz": "429,475.98",
+          "sjzz": "502,261.39",
+          "zqsl": "2931"
+        },
+        {
+          "cjje": "8,766.12",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;主板A股",
+          "ltsz": "252,689.57",
+          "sjzz": "283,044.46",
+          "zqsl": "1495"
+        },
+        {
+          "cjje": "0.95",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;主板B股",
+          "ltsz": "382.09",
+          "sjzz": "382.25",
+          "zqsl": "38"
+        },
+        {
+          "cjje": "8,848.27",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;创业板A股",
+          "ltsz": "176,404.32",
+          "sjzz": "218,834.67",
+          "zqsl": "1398"
+        },
+        {
+          "cjje": "1,443.84",
+          "lbmc": "基金",
+          "ltsz": "17,195.63",
+          "sjzz": "17,475.51",
+          "zqsl": "973"
+        },
+        {
+          "cjje": "1,407.65",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ETF",
+          "ltsz": "16,279.77",
+          "sjzz": "16,279.77",
+          "zqsl": "661"
+        },
+        {
+          "cjje": "34.98",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;LOF",
+          "ltsz": "483.27",
+          "sjzz": "483.27",
+          "zqsl": "285"
+        },
+        {
+          "cjje": "0.00",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;封闭式基金",
+          "ltsz": "0.00",
+          "sjzz": "0.00",
+          "zqsl": "0"
+        },
+        {
+          "cjje": "1.20",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;不动产基金",
+          "ltsz": "432.57",
+          "sjzz": "712.45",
+          "zqsl": "27"
+        },
+        {
+          "cjje": "3,585.89",
+          "lbmc": "债券",
+          "ltsz": "-",
+          "sjzz": "-",
+          "zqsl": "18229"
+        },
+        {
+          "cjje": "693.45",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;债券现券",
+          "ltsz": "35,567.19",
+          "sjzz": "1,027,493.35",
+          "zqsl": "17394"
+        },
+        {
+          "cjje": "2,880.23",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;债券回购",
+          "ltsz": "-",
+          "sjzz": "-",
+          "zqsl": "27"
+        },
+        {
+          "cjje": "12.19",
+          "lbmc": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ABS   ",
+          "ltsz": "5,185.51",
+          "sjzz": "5,185.51",
+          "zqsl": "808"
+        },
+        {
+          "cjje": "19.11",
+          "lbmc": "期权",
+          "ltsz": "-",
+          "sjzz": "-",
+          "zqsl": "562"
+        }
+      ],
+      "error": null,
+      "metadata": {
+        "catalogid": "1803_sczm",
+        "colStyle": {
+          "cjje": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "15%"
+          },
+          "lbmc": {
+            "align": "left",
+            "group": "false",
+            "hidden": "0",
+            "width": "15%"
+          },
+          "ltsz": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "14%"
+          },
+          "sjzz": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "12.5%"
+          },
+          "zqsl": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "10%"
+          }
+        },
+        "cols": {
+          "cjje": "成交金额<br>(亿元)",
+          "lbmc": "证券类别",
+          "ltsz": "流通市值<br>(亿元)",
+          "sjzz": "总市值<br>(亿元)",
+          "zqsl": "数量<br>(只)"
+        },
+        "colspan": 0,
+        "conditions": [
+          {
+            "clientvalidate": "",
+            "defaultValue": "2026-05-25",
+            "hidden": "0",
+            "inputType": "date",
+            "label": "查询日期",
+            "labelstyle": "1",
+            "maxlength": null,
+            "name": "txtQueryDate",
+            "options": null,
+            "otherProperties": null,
+            "property": null,
+            "required": "true",
+            "typeAhead": ""
+          }
+        ],
+        "excel": "xlsx",
+        "footer": "",
+        "header": "",
+        "hidden": "0",
+        "name": "证券类别统计",
+        "notes": null,
+        "pagecount": 0,
+        "pageno": 0,
+        "pagesize": -1,
+        "pagetype": "tabs",
+        "recordcount": 0,
+        "refreshCondition": false,
+        "reporttype": null,
+        "showrecordcount": false,
+        "subname": "2026-05-25",
+        "tabcss": null,
+        "tabkey": "tab1",
+        "tablestyle": "/common/css/table_main.css",
+        "topHeader": ""
+      }
+    },
+    {
+      "data": [],
+      "error": null,
+      "metadata": {
+        "catalogid": "1803_sczm",
+        "colStyle": {
+          "dq": {
+            "align": "center",
+            "group": "false",
+            "hidden": "0",
+            "width": "7"
+          },
+          "gbjye": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "14"
+          },
+          "jjjye": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "13"
+          },
+          "jyje": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "14"
+          },
+          "qqjye": {
+            "align": "right",
+            "group": "false",
+            "hidden": null,
+            "width": "13"
+          },
+          "rowid": {
+            "align": "center",
+            "group": "false",
+            "hidden": "0",
+            "width": "5"
+          },
+          "yxgjye": {
+            "align": "right",
+            "group": "false",
+            "hidden": null,
+            "width": "13"
+          },
+          "zqjye": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "13"
+          },
+          "zsc": {
+            "align": "right",
+            "group": "false",
+            "hidden": "0",
+            "width": "8"
+          }
+        },
+        "cols": {
+          "dq": "地区",
+          "gbjye": "股票交易额<br>(亿元)",
+          "jjjye": "基金交易额<br>(亿元)",
+          "jyje": "总交易额<br>(亿元)",
+          "qqjye": "期权交易额<br>(亿元)",
+          "rowid": "序号",
+          "yxgjye": "优先股交易额<br>(亿元)",
+          "zqjye": "债券交易额<br>(亿元)",
+          "zsc": "占市场%"
+        },
+        "colspan": 0,
+        "conditions": [
+          {
+            "clientvalidate": "",
+            "defaultValue": "",
+            "hidden": "0",
+            "inputType": "month",
+            "label": "查询日期",
+            "labelstyle": "1",
+            "maxlength": null,
+            "name": "DATETIME",
+            "options": null,
+            "otherProperties": null,
+            "property": null,
+            "required": "true",
+            "typeAhead": ""
+          },
+          {
+            "href": "http://www.szse.cn/aboutus/member/index.html?CATALOGID=1792_hylb_bs",
+            "inputType": "hrefButton",
+            "label": "会员列表",
+            "name": "button1"
+          }
+        ],
+        "excel": "xlsx",
+        "footer": "<table>\n\t\t\t\t\t\t<tbody>\n\t\t\t\t\t\t\t<tr>\n\t\t\t\t\t\t\t\t<td class=\"link1\" style=\"padding-left: 15px;;color: black;\">注：总交易额及股票交易额统计范围包含存托凭证。<br></td>\n\t\t\t\t\t\t\t</tr>\n\n\t\t\t\t\t\t</tbody>\n\t\t\t\t\t</table>",
+        "header": "",
+        "hidden": "0",
+        "name": "地区交易排序",
+        "notes": null,
+        "pagecount": 0,
+        "pageno": 1,
+        "pagesize": 20,
+        "pagetype": "tabs",
+        "recordcount": 0,
+        "refreshCondition": false,
+        "reporttype": null,
+        "showrecordcount": false,
+        "subname": "",
+        "tabcss": null,
+        "tabkey": "tab2",
+        "tablestyle": "/common/css/table_main.css",
+        "topHeader": ""
+      }
+    }
+  ],
+  "request_params": {
+    "CATALOGID": "1803_sczm",
+    "SHOWTYPE": "JSON",
+    "TABKEY": "tab1",
+    "random": "0.1",
+    "txtQueryDate": "2026-05-25"
+  },
+  "request_url": "http://www.szse.cn/api/report/ShowReport/data?SHOWTYPE=JSON&CATALOGID=1803_sczm&TABKEY=tab1&txtQueryDate=2026-05-25&random=0.1",
+  "response_hash": "52554d7af78bc63ffde85cccf19c091d1447dd8669bec856b3335ddcacc12558",
+  "source": "szse_official"
+}

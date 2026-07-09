@@ -1,0 +1,20 @@
+{
+  "archive_completed": false,
+  "archive_file": null,
+  "avg_duration_ms": 28904,
+  "execution_count": 14,
+  "failed_count": 6,
+  "failed_step_counts": {
+    "INDEX_FETCH": 3,
+    "TURNOVER_FETCH": 1,
+    "VALUATION_FETCH": 1
+  },
+  "job_prefix": "A_SHARE",
+  "latest_failed_finished_at": "2026-07-09T15:05:59.621752+08:00",
+  "latest_success_finished_at": "2026-07-09T18:08:15.601601+08:00",
+  "partial_success_count": 0,
+  "skipped_count": 1,
+  "success_count": 7,
+  "updated_at": "2026-07-09T18:08:15.604315+08:00",
+  "week_id": "2026-W28"
+}

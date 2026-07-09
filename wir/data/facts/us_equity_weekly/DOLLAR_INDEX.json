@@ -1,0 +1,21 @@
+{
+  "asset_module": "US_EQUITY",
+  "caliber": "FED_BROAD_NOMINAL_DOLLAR_INDEX",
+  "caliber_note": "美联储H.10广义名义美元指数，非ICE美元指数DXY",
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:09:04.841351+08:00",
+  "indicator": "DOLLAR_INDEX",
+  "latest_observation_date": "2026-07-02",
+  "latest_value": 120.6902,
+  "name": "美联储广义美元指数",
+  "partial_week": false,
+  "previous_week_observation_date": "2026-06-26",
+  "previous_week_value": 120.8866,
+  "primary_source": "fred:DTWEXBGS",
+  "source_authority": "OFFICIAL_GOVERNMENT",
+  "type": "market_indicator",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W27",
+  "weekly_change": -0.1964,
+  "weekly_return": -0.0016246631140258705
+}

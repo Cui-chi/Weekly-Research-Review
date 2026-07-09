@@ -1,0 +1,19 @@
+{
+  "asset_module": "US_EQUITY",
+  "current_week_close": 7482.7099609375,
+  "current_week_last_trade_date": "2026-07-08",
+  "generated_at": "2026-07-09T15:09:08.341597+08:00",
+  "historical_validation_source": "fred",
+  "historical_validation_status": "PASS",
+  "indicator": "SP500",
+  "name": "标普500",
+  "partial_week": true,
+  "previous_week_close": 7483.240234375,
+  "previous_week_last_trade_date": "2026-07-02",
+  "primary_freshness_status": "FRESH",
+  "primary_source": "yahoo:^GSPC",
+  "source_authority": "NON_OFFICIAL_MARKET_SOURCE",
+  "type": "index_return",
+  "week_id": "2026-W28",
+  "weekly_return": -7.086147456070169e-05
+}

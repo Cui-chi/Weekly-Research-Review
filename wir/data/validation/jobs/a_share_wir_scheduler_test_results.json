@@ -1,0 +1,5 @@
+{
+  "command": "python3 -m unittest discover tests",
+  "details": "Ran 206 tests in 0.229s; OK",
+  "status": "PASS"
+}

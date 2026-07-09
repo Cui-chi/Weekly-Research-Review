@@ -1,0 +1,32 @@
+{
+  "CSI300": {
+    "checked_at": "2026-07-08T15:25:27.756198+08:00",
+    "freshness": {
+      "checked_at": "2026-07-08T15:25:27.752939+08:00",
+      "freshness_reason": "within valuation publication lag (T+1)",
+      "freshness_status": "FRESH",
+      "latest_observation_date": "2026-07-07"
+    },
+    "indicator": "CSI300",
+    "sequence": {
+      "errors": [],
+      "warnings": []
+    },
+    "validation_status": "PRIMARY_ONLY"
+  },
+  "CSI_A500": {
+    "checked_at": "2026-07-08T15:25:28.350956+08:00",
+    "freshness": {
+      "checked_at": "2026-07-08T15:25:28.350841+08:00",
+      "freshness_reason": "within valuation publication lag (T+1)",
+      "freshness_status": "FRESH",
+      "latest_observation_date": "2026-07-07"
+    },
+    "indicator": "CSI_A500",
+    "sequence": {
+      "errors": [],
+      "warnings": []
+    },
+    "validation_status": "PRIMARY_ONLY"
+  }
+}

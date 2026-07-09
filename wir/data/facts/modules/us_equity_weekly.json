@@ -1,0 +1,132 @@
+{
+  "builder_version": "1.0",
+  "facts": [
+    {
+      "current_week_last_trade_date": "2026-07-08",
+      "data_status": "FRESH",
+      "indicator": "NASDAQ100",
+      "name": "纳斯达克100",
+      "partial_week": true,
+      "source_authority": "NON_OFFICIAL_MARKET_SOURCE",
+      "type": "index_return",
+      "validation_status": "PASS",
+      "weekly_return": -0.00261344878279679
+    },
+    {
+      "current_week_last_trade_date": "2026-07-08",
+      "data_status": "FRESH",
+      "indicator": "SP500",
+      "name": "标普500",
+      "partial_week": true,
+      "source_authority": "NON_OFFICIAL_MARKET_SOURCE",
+      "type": "index_return",
+      "validation_status": "PASS",
+      "weekly_return": -7.086147456070169e-05
+    },
+    {
+      "data_status": "FRESH",
+      "indicator": "US10Y_NOMINAL_YIELD",
+      "latest_observation_date": "2026-07-07",
+      "latest_value_percent": 4.55,
+      "name": "美国10年期国债名义收益率",
+      "partial_week": true,
+      "previous_week_observation_date": "2026-07-02",
+      "previous_week_value_percent": 4.49,
+      "source_authority": "OFFICIAL_GOVERNMENT",
+      "type": "yield",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_change_basis_points": 6.0,
+      "weekly_change_percentage_points": 0.06
+    },
+    {
+      "data_status": "FRESH",
+      "indicator": "US10Y_REAL_YIELD",
+      "latest_observation_date": "2026-07-07",
+      "latest_value_percent": 2.3,
+      "name": "美国10年期TIPS实际利率",
+      "partial_week": true,
+      "previous_week_observation_date": "2026-07-02",
+      "previous_week_value_percent": 2.26,
+      "source_authority": "OFFICIAL_GOVERNMENT",
+      "type": "yield",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_change_basis_points": 4.0,
+      "weekly_change_percentage_points": 0.04
+    },
+    {
+      "data_status": "FRESH",
+      "indicator": "US5Y_REAL_YIELD",
+      "latest_observation_date": "2026-07-07",
+      "latest_value_percent": 1.99,
+      "name": "美国5年期TIPS实际利率",
+      "partial_week": true,
+      "previous_week_observation_date": "2026-07-02",
+      "previous_week_value_percent": 1.99,
+      "source_authority": "OFFICIAL_GOVERNMENT",
+      "type": "yield",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_change_basis_points": 0.0,
+      "weekly_change_percentage_points": 0.0
+    },
+    {
+      "caliber": "FED_BROAD_NOMINAL_DOLLAR_INDEX",
+      "caliber_note": "美联储H.10广义名义美元指数，非ICE美元指数DXY",
+      "data_status": "FRESH",
+      "indicator": "DOLLAR_INDEX",
+      "latest_observation_date": "2026-07-02",
+      "latest_value": 120.6902,
+      "name": "美联储广义美元指数",
+      "partial_week": false,
+      "previous_week_observation_date": "2026-06-26",
+      "previous_week_value": 120.8866,
+      "source_authority": "OFFICIAL_GOVERNMENT",
+      "type": "market_indicator",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_change": -0.1964,
+      "weekly_return": -0.0016246631140258705
+    },
+    {
+      "caliber": "CBOE_VIX_INDEX",
+      "caliber_note": null,
+      "data_status": "FRESH",
+      "indicator": "VIX",
+      "latest_observation_date": "2026-07-08",
+      "latest_value": 16.9,
+      "name": "VIX波动率指数",
+      "partial_week": true,
+      "previous_week_observation_date": "2026-07-03",
+      "previous_week_value": 15.81,
+      "source_authority": "OFFICIAL_EXCHANGE",
+      "type": "market_indicator",
+      "validation_status": "PRIMARY_ONLY",
+      "weekly_change": 1.09,
+      "weekly_return": 0.06894370651486392
+    }
+  ],
+  "generated_at": "2026-07-09T15:09:08.367842+08:00",
+  "module": "US_EQUITY",
+  "module_completeness": {
+    "available_count": 7,
+    "failed_indicators": [],
+    "missing_indicators": [],
+    "required_count": 7,
+    "status": "COMPLETE"
+  },
+  "module_confidence": {
+    "level": "MEDIUM",
+    "reasons": [
+      "US10Y_NOMINAL_YIELD uses official primary-only sources",
+      "US10Y_REAL_YIELD uses official primary-only sources",
+      "US5Y_REAL_YIELD uses official primary-only sources",
+      "DOLLAR_INDEX uses official primary-only sources",
+      "VIX uses official primary-only sources"
+    ]
+  },
+  "module_status": "COMPLETE",
+  "partial_week": true,
+  "period": {
+    "end": "2026-07-12",
+    "start": "2026-07-06"
+  },
+  "week_id": "2026-W28"
+}

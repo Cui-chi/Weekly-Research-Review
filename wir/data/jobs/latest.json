@@ -1,0 +1,23 @@
+{
+  "latest_data_result": {
+    "archive_created": false,
+    "archive_file": null,
+    "latest_trade_date": "2026-07-08",
+    "latest_turnover_date": "2026-07-08",
+    "latest_valuation_date": "2026-07-08",
+    "module_completeness": "COMPLETE",
+    "module_confidence": "MEDIUM",
+    "partial_week": true,
+    "week_id": "2026-W28"
+  },
+  "latest_execution_id": "20260709T180815+0800-a-share-weekly-archive-manual",
+  "latest_failed_execution_id": "20260709T150549+0800-a-share-daily-refresh-manual",
+  "latest_finished_at": "2026-07-09T18:08:15.601601+08:00",
+  "latest_job_name": "A_SHARE_WEEKLY_ARCHIVE",
+  "latest_started_at": "2026-07-09T18:08:15.576801+08:00",
+  "latest_status": "SUCCESS",
+  "latest_successful_execution_id": "20260709T180815+0800-a-share-weekly-archive-manual",
+  "latest_successful_finished_at": "2026-07-09T18:08:15.601601+08:00",
+  "latest_trigger_type": "MANUAL",
+  "updated_at": "2026-07-09T18:08:15.602345+08:00"
+}

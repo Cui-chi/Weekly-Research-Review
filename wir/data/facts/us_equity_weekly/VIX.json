@@ -1,0 +1,21 @@
+{
+  "asset_module": "US_EQUITY",
+  "caliber": "CBOE_VIX_INDEX",
+  "caliber_note": null,
+  "data_status": "FRESH",
+  "generated_at": "2026-07-09T15:09:08.360802+08:00",
+  "indicator": "VIX",
+  "latest_observation_date": "2026-07-08",
+  "latest_value": 16.9,
+  "name": "VIX波动率指数",
+  "partial_week": true,
+  "previous_week_observation_date": "2026-07-03",
+  "previous_week_value": 15.81,
+  "primary_source": "cboe:VIX",
+  "source_authority": "OFFICIAL_EXCHANGE",
+  "type": "market_indicator",
+  "validation_status": "PRIMARY_ONLY",
+  "week_id": "2026-W28",
+  "weekly_change": 1.09,
+  "weekly_return": 0.06894370651486392
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WIR · 周度投资事实回顾</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div id="app">
+  <div class="boot-error card">
+    <h2>数据未加载</h2>
+    <p>页面数据尚未生成或加载失败。请先运行：</p>
+    <pre>python3 -m wir.scripts.pipeline.run --module A_SHARE --build-web-data</pre>
+  </div>
+</div>
+<script src="data/wir_data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

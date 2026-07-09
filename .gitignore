@@ -18,3 +18,12 @@ env/
 
 # OS metadata
 .DS_Store
+
+# Local agent / IDE tooling (contains machine-absolute paths)
+.claude/
+
+# Application logs
+wir/logs/
+
+# Scheduler lock files (runtime-only; never version-controlled)
+wir/data/jobs/scheduler/

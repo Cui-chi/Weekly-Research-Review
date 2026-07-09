@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.wir.a-share.weekly-archive</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>@PYTHON@</string>
+    <string>-m</string>
+    <string>wir.scripts.jobs.run</string>
+    <string>--job</string>
+    <string>A_SHARE_WEEKLY_ARCHIVE</string>
+    <string>--trigger</string>
+    <string>SCHEDULED</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>@PROJECT_ROOT@</string>
+  <key>StandardOutPath</key>
+  <string>@PROJECT_ROOT@/wir/logs/a-share-weekly-archive.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>@PROJECT_ROOT@/wir/logs/a-share-weekly-archive.err.log</string>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PYTHONPATH</key>
+    <string>@PROJECT_ROOT@</string>
+    <key>TZ</key>
+    <string>Asia/Shanghai</string>
+  </dict>
+  <key>RunAtLoad</key>
+  <false/>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>6</integer>
+    <key>Hour</key>
+    <integer>9</integer>
+    <key>Minute</key>
+    <integer>30</integer>
+  </dict>
+</dict>
+</plist>
+

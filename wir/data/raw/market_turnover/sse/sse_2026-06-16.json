@@ -1,0 +1,62 @@
+{
+  "fetched_at": "2026-07-09T15:07:50.966001+08:00",
+  "http_status": 200,
+  "observation_date": "2026-06-16",
+  "original_unit": "亿元",
+  "raw_payload": {
+    "actionErrors": [],
+    "actionMessages": [],
+    "fieldErrors": {},
+    "isPagination": "false",
+    "jsonCallBack": null,
+    "locale": "en",
+    "pageHelp": {
+      "beginPage": 1,
+      "cacheSize": 5,
+      "data": null,
+      "endDate": null,
+      "endPage": null,
+      "objectResult": null,
+      "pageCount": null,
+      "pageNo": 1,
+      "pageSize": 10,
+      "pageSizeWithOutLimit": 10,
+      "searchDate": null,
+      "sort": null,
+      "startDate": null,
+      "total": 0
+    },
+    "pageNo": null,
+    "pageSize": null,
+    "queryDate": "",
+    "result": [
+      {
+        "AVG_PE_RATE": "16.76",
+        "LIST_NUM": "2355",
+        "NEGO_TO_RATE": "2.1607",
+        "NEGO_VALUE": "634470.46",
+        "PRODUCT_CODE": "17",
+        "TOTAL_TO_RATE": "2.0093",
+        "TOTAL_VALUE": "682283.24",
+        "TRADE_AMT": "13709.06",
+        "TRADE_DATE": "20260616",
+        "TRADE_NUM": "0.235",
+        "TRADE_VOL": "617.07"
+      }
+    ],
+    "securityCode": "",
+    "sqlId": "COMMON_SSE_SJ_GPSJ_CJGK_MRGK_C",
+    "texts": null,
+    "type": "inParams",
+    "validateCode": ""
+  },
+  "request_params": {
+    "PRODUCT_CODE": "17",
+    "SEARCH_DATE": "2026-06-16",
+    "sqlId": "COMMON_SSE_SJ_GPSJ_CJGK_MRGK_C",
+    "type": "inParams"
+  },
+  "request_url": "http://query.sse.com.cn/commonQuery.do?sqlId=COMMON_SSE_SJ_GPSJ_CJGK_MRGK_C&PRODUCT_CODE=17&type=inParams&SEARCH_DATE=2026-06-16",
+  "response_hash": "30c9a27da999e5b0acfc56a2af5d6ffe49cc5285b048bc05313a935dc9dbc211",
+  "source": "sse_official"
+}

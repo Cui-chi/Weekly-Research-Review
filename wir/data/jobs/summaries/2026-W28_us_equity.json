@@ -1,0 +1,16 @@
+{
+  "archive_completed": false,
+  "archive_file": null,
+  "avg_duration_ms": 5158,
+  "execution_count": 7,
+  "failed_count": 0,
+  "failed_step_counts": {},
+  "job_prefix": "US_EQUITY",
+  "latest_failed_finished_at": null,
+  "latest_success_finished_at": "2026-07-09T18:12:12.534348+08:00",
+  "partial_success_count": 0,
+  "skipped_count": 2,
+  "success_count": 5,
+  "updated_at": "2026-07-09T18:12:12.538025+08:00",
+  "week_id": "2026-W28"
+}

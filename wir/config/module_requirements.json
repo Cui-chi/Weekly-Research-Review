@@ -1,0 +1,119 @@
+{
+  "A_SHARE": {
+    "required_indicators": [
+      "CSI300",
+      "CSI_A500",
+      "A_SHARE_TURNOVER",
+      "CSI300_VALUATION",
+      "CSI_A500_VALUATION"
+    ],
+    "optional_indicators": [],
+    "indicators": {
+      "CSI300": {
+        "type": "index_return",
+        "name": "沪深300",
+        "fact_path": "facts/index_weekly/CSI300.json",
+        "source_authority": "NON_OFFICIAL_MARKET_SOURCE"
+      },
+      "CSI_A500": {
+        "type": "index_return",
+        "name": "中证A500",
+        "fact_path": "facts/index_weekly/CSI_A500.json",
+        "source_authority": "NON_OFFICIAL_MARKET_SOURCE"
+      },
+      "A_SHARE_TURNOVER": {
+        "type": "market_turnover",
+        "name": "沪深两市股票成交额",
+        "fact_path": "facts/market/a_share_turnover_weekly.json",
+        "source_authority": "OFFICIAL_EXCHANGE"
+      },
+      "CSI300_VALUATION": {
+        "type": "valuation",
+        "name": "沪深300估值",
+        "fact_path": "facts/valuation_weekly/CSI300_VALUATION.json",
+        "source_authority": "OFFICIAL_INDEX_PROVIDER"
+      },
+      "CSI_A500_VALUATION": {
+        "type": "valuation",
+        "name": "中证A500估值",
+        "fact_path": "facts/valuation_weekly/CSI_A500_VALUATION.json",
+        "source_authority": "OFFICIAL_INDEX_PROVIDER"
+      }
+    }
+  },
+  "US_EQUITY": {
+    "required_indicators": [
+      "NASDAQ100",
+      "SP500",
+      "US10Y_NOMINAL_YIELD",
+      "US10Y_REAL_YIELD",
+      "US5Y_REAL_YIELD",
+      "DOLLAR_INDEX",
+      "VIX"
+    ],
+    "optional_indicators": [
+      "NASDAQ100_VALUATION",
+      "SP500_VALUATION"
+    ],
+    "indicators": {
+      "NASDAQ100": {
+        "type": "index_return",
+        "name": "纳斯达克100",
+        "fact_path": "facts/us_equity_weekly/NASDAQ100.json",
+        "source_authority": "NON_OFFICIAL_MARKET_SOURCE"
+      },
+      "SP500": {
+        "type": "index_return",
+        "name": "标普500",
+        "fact_path": "facts/us_equity_weekly/SP500.json",
+        "source_authority": "NON_OFFICIAL_MARKET_SOURCE"
+      },
+      "US10Y_NOMINAL_YIELD": {
+        "type": "yield",
+        "name": "美国10年期国债名义收益率",
+        "fact_path": "facts/us_equity_weekly/US10Y_NOMINAL_YIELD.json",
+        "source_authority": "OFFICIAL_GOVERNMENT",
+        "week_lag_tolerant": true
+      },
+      "US10Y_REAL_YIELD": {
+        "type": "yield",
+        "name": "美国10年期TIPS实际利率",
+        "fact_path": "facts/us_equity_weekly/US10Y_REAL_YIELD.json",
+        "source_authority": "OFFICIAL_GOVERNMENT",
+        "week_lag_tolerant": true
+      },
+      "US5Y_REAL_YIELD": {
+        "type": "yield",
+        "name": "美国5年期TIPS实际利率",
+        "fact_path": "facts/us_equity_weekly/US5Y_REAL_YIELD.json",
+        "source_authority": "OFFICIAL_GOVERNMENT",
+        "week_lag_tolerant": true
+      },
+      "DOLLAR_INDEX": {
+        "type": "market_indicator",
+        "name": "美联储广义美元指数",
+        "fact_path": "facts/us_equity_weekly/DOLLAR_INDEX.json",
+        "source_authority": "OFFICIAL_GOVERNMENT",
+        "week_lag_tolerant": true
+      },
+      "VIX": {
+        "type": "market_indicator",
+        "name": "VIX波动率指数",
+        "fact_path": "facts/us_equity_weekly/VIX.json",
+        "source_authority": "OFFICIAL_EXCHANGE"
+      },
+      "NASDAQ100_VALUATION": {
+        "type": "valuation",
+        "name": "纳斯达克100估值",
+        "fact_path": "facts/us_equity_weekly/NASDAQ100_VALUATION.json",
+        "source_authority": "UNKNOWN"
+      },
+      "SP500_VALUATION": {
+        "type": "valuation",
+        "name": "标普500估值",
+        "fact_path": "facts/us_equity_weekly/SP500_VALUATION.json",
+        "source_authority": "UNKNOWN"
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data_result": {
+    "archive_created": false,
+    "archive_file": null,
+    "latest_trade_date": "2026-07-08",
+    "latest_turnover_date": "2026-07-08",
+    "latest_valuation_date": "2026-07-07",
+    "module_completeness": "COMPLETE",
+    "module_confidence": "MEDIUM",
+    "partial_week": true,
+    "week_id": "2026-W28"
+  },
+  "duration_ms": 17482,
+  "errors": [],
+  "execution_id": "20260708T170337+0800-a-share-daily-refresh-manual",
+  "exit_code": 0,
+  "finished_at": "2026-07-08T17:03:55.254333+08:00",
+  "host": "localhost",
+  "job_name": "A_SHARE_DAILY_REFRESH",
+  "pid": 13238,
+  "previous_successful_execution_id": null,
+  "started_at": "2026-07-08T17:03:37.772181+08:00",
+  "status": "SUCCESS",
+  "steps": [
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:37.873484+08:00",
+      "input_dates": {},
+      "message": "precheck ok",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:37.872681+08:00",
+      "status": "SUCCESS",
+      "step": "PRECHECK",
+      "warnings": []
+    },
+    {
+      "duration_ms": 550,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:38.424549+08:00",
+      "input_dates": {},
+      "message": "index fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/index_daily/CSI300.csv",
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/index_daily/CSI_A500.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:37.873926+08:00",
+      "status": "SUCCESS",
+      "step": "INDEX_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 14570,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:52.996087+08:00",
+      "input_dates": {},
+      "message": "turnover fetch complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/normalized/market_turnover/a_share_daily.csv"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:38.425136+08:00",
+      "status": "SUCCESS",
+      "step": "TURNOVER_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 930,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:53.927864+08:00",
+      "input_dates": {},
+      "message": "valuation fetch complete",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:52.996888+08:00",
+      "status": "SUCCESS",
+      "step": "VALUATION_FETCH",
+      "warnings": []
+    },
+    {
+      "duration_ms": 1294,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.223412+08:00",
+      "input_dates": {},
+      "message": "index facts complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/facts/index_weekly/CSI300.json",
+        "/Users/cuichi/Documents/WIR/wir/data/facts/index_weekly/CSI_A500.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:53.928517+08:00",
+      "status": "SUCCESS",
+      "step": "INDEX_FACTS",
+      "warnings": []
+    },
+    {
+      "duration_ms": 2,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.226660+08:00",
+      "input_dates": {},
+      "message": "turnover facts complete",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/facts/market/a_share_turnover_weekly.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.224083+08:00",
+      "status": "SUCCESS",
+      "step": "TURNOVER_FACTS",
+      "warnings": []
+    },
+    {
+      "duration_ms": 3,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.230911+08:00",
+      "input_dates": {},
+      "message": "valuation facts complete",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.227553+08:00",
+      "status": "SUCCESS",
+      "step": "VALUATION_FACTS",
+      "warnings": []
+    },
+    {
+      "duration_ms": 10,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.241914+08:00",
+      "input_dates": {},
+      "message": "module build complete",
+      "output_dates": {
+        "latest_trade_date": "2026-07-08",
+        "latest_turnover_date": "2026-07-08",
+        "latest_valuation_date": "2026-07-07"
+      },
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/data/facts/modules/a_share_weekly.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.231828+08:00",
+      "status": "SUCCESS",
+      "step": "MODULE_BUILD",
+      "warnings": []
+    },
+    {
+      "duration_ms": 0,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.243170+08:00",
+      "input_dates": {},
+      "message": "skipped",
+      "output_dates": {},
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.242623+08:00",
+      "status": "SKIPPED",
+      "step": "ARCHIVE",
+      "warnings": []
+    },
+    {
+      "duration_ms": 6,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.250541+08:00",
+      "input_dates": {},
+      "message": "web data built",
+      "output_dates": {},
+      "output_files": [
+        "/Users/cuichi/Documents/WIR/wir/web/data/wir_data.json"
+      ],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.243735+08:00",
+      "status": "SUCCESS",
+      "step": "WEB_DATA_BUILD",
+      "warnings": []
+    },
+    {
+      "duration_ms": 2,
+      "error_code": null,
+      "errors": [],
+      "finished_at": "2026-07-08T17:03:55.253643+08:00",
+      "input_dates": {},
+      "message": "post validation ok",
+      "output_dates": {
+        "latest_trade_date": "2026-07-08",
+        "latest_turnover_date": "2026-07-08",
+        "latest_valuation_date": "2026-07-07"
+      },
+      "output_files": [],
+      "retry_count": 0,
+      "started_at": "2026-07-08T17:03:55.251316+08:00",
+      "status": "SUCCESS",
+      "step": "POST_VALIDATION",
+      "warnings": []
+    }
+  ],
+  "trigger_type": "MANUAL",
+  "warnings": [],
+  "working_directory": "/Users/cuichi/Documents/WIR"
+}

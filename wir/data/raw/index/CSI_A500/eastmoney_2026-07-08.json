@@ -1,0 +1,38 @@
+{
+  "fetched_at": "2026-07-08T17:05:33.867353+08:00",
+  "http_status": 200,
+  "indicator": "CSI_A500",
+  "raw_payload": {
+    "data": {
+      "code": "000510",
+      "decimal": 2,
+      "dktotal": 5223,
+      "klines": [
+        "2026-07-08,6038.88,5952.43,6063.72,5942.87,348848506,1099892226565.10,2.01,-1.18,-71.17,1.05"
+      ],
+      "market": 1,
+      "name": "中证A500",
+      "preKPrice": 6023.6
+    },
+    "dlmkts": "",
+    "dsc": "0",
+    "full": 0,
+    "lt": 1,
+    "rc": 0,
+    "rt": 17,
+    "svr": 181669691
+  },
+  "request_params": {
+    "beg": "20260708",
+    "end": "20500101",
+    "fields1": "f1,f2,f3,f4,f5,f6",
+    "fields2": "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
+    "fqt": "0",
+    "iscca": "1",
+    "klt": "101",
+    "secid": "1.000510"
+  },
+  "request_url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?klt=101&fqt=0&end=20500101&iscca=1&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&secid=1.000510&beg=20260708",
+  "response_hash": "fa6b8045958200884ea7789740656f5f06d5c54180333eadd38f4260455c17fb",
+  "source": "eastmoney"
+}
